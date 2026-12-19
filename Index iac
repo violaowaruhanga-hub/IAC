@@ -1,0 +1,114 @@
+
+:root {
+  --blue: #0756B8;
+  --green: #00852A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #19B84A;
+  color: white;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 55px 20px;
+  text-align: center;
+  background: #19B84A;
+}
+
+.welcome {
+  padding: 25px 10px 40px;
+}
+
+.welcome h1 {
+  color: #0756B8;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.company-name {
+  color: #0756B8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.access-panel {
+  background: #13A83E;
+  padding: 30px 20px;
+  border-radius: 20px;
+}
+
+.access-panel h2 {
+  color: white;
+  font-size: 28px;
+}
+
+.button-row {
+  display: grid;
+  gap: 15px;
+}
+
+.main-button,
+.submit-button {
+  background: #006B24;
+  color: white;
+  padding: 17px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main-button:hover,
+.submit-button:hover {
+  background: #004D19;
+}
+
+.account-form {
+  background: #E4FFE9;
+  color: #12351D;
+  padding: 22px;
+  margin-top: 25px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.account-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.text-button {
+  color: blue;
+  cursor: pointer;
+}
+
+.message {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+footer {
+  margin-top: 25px;
+  color: white;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (min-width: 560px) {
+  .button-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
